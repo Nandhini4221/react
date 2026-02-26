@@ -1,0 +1,16 @@
+.app {
+  height: 100vh;
+  text-align: center;
+  padding: 50px;
+  transition: 0.3s;
+}
+
+.light {
+  background: white;
+  color: black;
+}
+
+.dark {
+  background: black;
+  color: white;
+}
